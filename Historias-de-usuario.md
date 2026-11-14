@@ -1,14 +1,3 @@
-
-# Historias de usuario
-
-En esta sección se presentan las historias de usuario iniciales de Huellitas Bolivia, que servirán como base para el desarrollo de las primeras funcionalidades de la aplicación.
-
-Estas historias podrán modificarse o ampliarse según las necesidades del proyecto.
-
-**Estado:** Pendientes de revisión y aprobación.
-
-<br>
-
 ## HU-01: Registro de usuario
 
 **Descripción:**
