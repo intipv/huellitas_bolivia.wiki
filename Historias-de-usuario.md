@@ -1,4 +1,4 @@
-HU-01: Registro de usuario
+## HU-01: Registro de usuario
 
 Descripción:
 
@@ -14,7 +14,7 @@ Se muestra un mensaje de confirmación o error según el resultado.
 
 
 
-HU-02: Inicio de sesión
+## # HU-02: Inicio de sesión
 
 Descripción:
 
@@ -30,7 +30,7 @@ Solo los usuarios autenticados pueden acceder a las funciones protegidas.
 
 
 
-HU-03: Reportar una mascota perdida
+## HU-03: Reportar una mascota perdida
 
 Descripción:
 
@@ -46,7 +46,7 @@ El reporte queda asociado al usuario que lo creó y solo puede publicarse cuando
 
 
 
-HU-04: Reportar un animal avistado
+## HU-04: Reportar un animal avistado
 
 Descripción:
 
@@ -62,7 +62,7 @@ El reporte se identifica como un avistamiento y solo puede publicarse cuando est
 
 
 
-HU-05: Adjuntar fotografías
+## HU-05: Adjuntar fotografías
 
 Descripción:
 
@@ -78,7 +78,7 @@ La fotografía se almacena correctamente y se muestra en el reporte.
 
 
 
-HU-06: Registrar ubicación
+## HU-06: Registrar ubicación
 
 Descripción:
 
@@ -94,7 +94,7 @@ Se muestra una ubicación aproximada para proteger la privacidad.
 
 
 
-HU-07: Consultar reportes
+## HU-07: Consultar reportes
 
 Descripción:
 
@@ -110,7 +110,7 @@ El usuario puede seleccionar un reporte para ver sus detalles.
 
 
 
-HU-08: Visualizar reportes en el mapa
+## HU-08: Visualizar reportes en el mapa
 
 Descripción:
 
@@ -126,7 +126,7 @@ Al seleccionar un marcador, se muestra información básica del animal.
 
 
 
-HU-09: Contactar al autor de un reporte
+## HU-09: Contactar al autor de un reporte
 
 Descripción:
 
@@ -142,7 +142,7 @@ No se muestran públicamente datos personales de contacto.
 
 
 
-HU-10: Actualizar el estado de un reporte
+## HU-10: Actualizar el estado de un reporte
 
 Descripción:
 
